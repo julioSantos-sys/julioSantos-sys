@@ -2,7 +2,7 @@
 
 I'm an Information Systems student at the Universidade Estadual de Goiás(UEG), focused on IT Infrastructure, Linux System Administration, and DevOps.
 
-Currently working as an IT Infrastructure Intern at the Secretaria de Indústria e Com�rcio (SIC-GO), gaining hands-on xeperience with Linux environments, application deployment, containerization, and CI/CD pipelines.
+Currently working as an IT Infrastructure Intern at the Secretaria de Indústria e Comércio (SIC-GO), gaining hands-on xeperience with Linux environments, application deployment, containerization, and CI/CD pipelines.
 
 ## Languages and Tools
 
