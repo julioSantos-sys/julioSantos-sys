@@ -14,3 +14,7 @@ Currently working as an IT Infrastructure Intern at the Secretaria de Indústria
 
 * Portuguese — Native
 * English — Advanced (EF SET C1)
+
+## ♟️ Beyond the Terminal
+
+Chess player rated 2000+ on [Chess.com](https://www.chess.com/member/arpanet_01).
